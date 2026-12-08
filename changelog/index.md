@@ -11,6 +11,7 @@ Welcome to the eLMS ChangeLog! This section documents all the important changes,
 
 | Product Version | Flutter Version | Kotlin Version | AGP Version | distributionUrl (Gradle) | JDK Version |
 |----------------|----------------|---------------|-------------|--------------------------|-------------|
+| 2.0.0          | 3.47.9         | 2.3.21        | 9.1.0       | 9.3.1                    | 17          |
 | 1.5.0          | 3.47.9         | 2.3.21        | 9.1.0       | 9.3.1                    | 17          |
 | 1.4.0          | 3.47.5         | 2.3.21        | 8.11.1      | 9.1.0                    | 17          |
 | 1.3.0          | 3.44.8         | 2.3.21        | 8.11.1      | 9.1.0                    | 17          |
@@ -19,6 +20,27 @@ Welcome to the eLMS ChangeLog! This section documents all the important changes,
 ## Version History
 
 <details open>
+<summary>Version 2.0.0 (Updated on 08 Dec 2026)</summary>
+
+- [Improved] Major update: code restructured across all three codebases for a cleaner architecture and easier future add-ons [Panel, App, Web]
+- [Added] PayU and Cashfree payment gateway add-on support, with Module Management [Panel]
+- [Added] Notification Settings: edit, translate, preview and test push and email per event [Panel]
+- [Added] Admin notification bell, list and browser push [Panel]
+- [Added] Device login limit, with the option to view and sign out a user's devices [Panel]
+- [Added] Charge percentage setting for iOS in-app purchases [Panel]
+- [Added] Specialisations in enrollments and tracking, with filters and a detail page [Panel]
+- [Added] Tablet support with wide layouts and a side navigation bar [App]
+- [Added] Screen reader support, RTL layout and system font size scaling [App]
+- [Added] Notifications open the related page when clicked [Web]
+- [Added] Quiz timer, assignment upload progress with Cancel, tab swiping and retry for lists that fail to load [App]
+- [Improved] Stronger security across sign-in, payments and file storage, with a cleaner logout [Panel, App]
+- [Improved] Faster app startup and more reliable wallet top-ups on slow connections [App]
+- [Improved] Auto scroll in the home page slider [Web]
+- [Fixed] Bug fixes and general improvements [Panel, Web, App]
+
+</details>
+
+<details>
 <summary>Version 1.5.0 (Updated on 03 Nov 2026)</summary>
 
 - [Added] Specialisations: bundle courses into an ordered learning path with its own certificate, exclusive resources and an optional discount [Panel, Web, App]
