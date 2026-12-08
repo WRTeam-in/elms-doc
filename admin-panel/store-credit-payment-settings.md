@@ -15,7 +15,18 @@ Go to **Settings → Store Credit Payment**. These settings connect your iOS app
 | **Private Key (.p8 content)** | Full contents of the downloaded `.p8` file, including the BEGIN/END lines. |
 | **Bundle ID** | Your iOS app's bundle identifier. |
 | **Environment** | *Sandbox (Testing)* while developing, *Production* once the app is live. |
+| **iOS In-App Purchase Charges (%)** | Percentage deducted from the purchased amount before credits are added to the user's wallet. Default is 30%. Use `0` for no deduction. |
 | **App Store Server Notifications URL** | Webhook URL to paste in App Store Connect (read-only, use the copy button). |
+
+### iOS In-App Purchase Charges (%)
+
+Apple keeps a commission on every in-app purchase. This setting lets you pass that charge on, by deducting a percentage from the amount the user paid before the store credit is added to their wallet.
+
+| Setting | Wallet credit for a 100 purchase |
+|---|---|
+| **30** (default) | 70 |
+| **15** | 85 |
+| **0** (no deduction) | 100 |
 
 Use **Send Test Notification** to verify the credentials and send a test notification to your webhook. Save the settings first. Click **Update** to save.
 

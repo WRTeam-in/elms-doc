@@ -16,6 +16,7 @@ Basic platform configuration.
 - **Maximum Video Upload Size (MB)** – largest video file that can be uploaded.
 - **Timezone** – default timezone for dates and times across the system.
 - **Weekly Average Watch Hours** – weekly average watch hours of a course.
+- **Device Login Limit** – maximum number of devices (app and website together) a learner or instructor can be signed in on at the same time. When the limit is exceeded, the earliest signed-in device is signed out. The default is 5.
 - **Maintenance Mode** – temporarily disables the system for visitors while you make changes.
 
 ### Branding

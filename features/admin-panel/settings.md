@@ -14,7 +14,7 @@ The System Settings section serves as the core configuration hub for your platfo
 
 ![General Settings](../../static/images/admin/system-settings-general.png)
 
-Configure the platform name, schema, maximum video upload size, default timezone, weekly average watch hours, and maintenance mode.
+Configure the platform name, schema, maximum video upload size, default timezone, weekly average watch hours, device login limit, and maintenance mode. The **Device Login Limit** sets how many devices (app and website together) a learner or instructor can be signed in on at the same time, with a default of 5. When a user signs in on one device more than the limit, the earliest signed-in device is signed out automatically.
 
 ### Branding
 
@@ -112,7 +112,9 @@ Allows admins to configure and manage payment gateways used on the platform for 
 
 ![Store Credit Payment](../../static/images/admin/store-credit-payment-settings-page.png)
 
-Allows admins to configure the required Apple App Store payment and server notification credentials for handling iOS in-app purchase validations. Admins can add the Issuer ID, Key ID, Private Key content, Bundle ID, and environment type, along with the App Store Server Notification URL for receiving transaction updates from Apple. A test connection option is also available to verify the configured credentials and notification setup.
+Allows admins to configure the required Apple App Store payment and server notification credentials for handling iOS in-app purchase validations. Admins can add the Issuer ID, Key ID, Private Key content, Bundle ID, and environment type, set the **iOS In-App Purchase Charges (%)**, along with the App Store Server Notification URL for receiving transaction updates from Apple. A test connection option is also available to verify the configured credentials and notification setup.
+
+The **iOS In-App Purchase Charges (%)** field sets the percentage that is deducted from the purchased amount before credits are added to the user's wallet. For example, with the default of 30%, a purchase of 100 adds 70 to the wallet. Enter 0 for no deduction.
 
 ## Languages
 
@@ -125,6 +127,26 @@ Allows admins to create and manage multilingual support for the platform by addi
 ![System Update](../../static/images/admin/system-update.png)
 
 Allows admins to update the backend system to newer product versions by uploading the provided update package ZIP file and entering the Envato purchase code for verification. The page displays the current system version, provides important update instructions, and validates the uploaded package before processing the system upgrade.
+
+## Notification Settings
+
+![Notification Settings](../../static/images/admin/notification-settings-admin.png)
+
+Allows admins to control every notification the platform sends. Notifications are grouped into four tabs by audience: **Admin**, **Instructor**, **Learner** and **Broadcast**, each showing how many notifications it holds. Every notification is listed with its ID, name, a preview of its title and message, who it is sent to, and individual **Push** and **Email** switches so each channel can be turned on or off separately. The list can be searched and filtered to show all notifications, those with push turned off, those with email turned off, or those whose text has been edited. Language badges next to a notification show the languages in which its text has been customised.
+
+![Instructor Notifications](../../static/images/admin/notification-settings-instructor.png)
+
+![Learner Notifications](../../static/images/admin/notification-settings-learner.png)
+
+The Instructor and Learner tabs work in the same way as the Admin tab. For admin notifications, **Push** is delivered to both the admin panel notification list and as a browser push, and admin emails go to the admin email address set on the panel.
+
+![Broadcast Notifications](../../static/images/admin/notification-settings-broadcast.png)
+
+Broadcast notifications go to large audiences, such as a new course or specialization being published, so they are push only. Email is available only for live class notifications, and only reaches enrolled learners.
+
+![Edit Notification](../../static/images/admin/notification-settings-edit.png)
+
+The edit icon on any notification opens its template editor. Each supported language has its own tab, where the push **Title** and **Message** and the email **Subject**, **Body** (rich text editor) and **Button Text** can be changed, and the push and email channels can be enabled separately. A **Variables** panel lists placeholders such as `{instructor_name}` or `{app_name}` that can be clicked to insert into the text and are replaced with real data when the notification is sent. A **Live preview** shows how the push notification and email will look with sample data, with **Send test push** and **Send test email** buttons to try them out. **Save** stores the changes and **Reset to default** restores the original text.
 
 ## HLS Management
 
